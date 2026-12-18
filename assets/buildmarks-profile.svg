@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" class="card card-auto" data-layout="compact" role="img" width="420" height="304" viewBox="0 0 420 304" aria-labelledby="title desc">
   <title id="title">Buildmarks project card for 0disoft</title>
-  <desc id="desc">First Steps Coach. The first steps feel supported. The path is gathering a longer story. Buildmarks reviewed 30 repositories and found 32 project practices. The overall result is Gold I, 63 out of 100. Maintainability Gold I, 69 out of 100, Project Readiness Gold I, 69 out of 100, Ease of Use Platinum IV, 79 out of 100, Shipping Gold II, 51 out of 100, Consistency Gold IV, 38 out of 100, Project Care Gold I, 60 out of 100. Owner-supplied private repositories are included and cannot be checked independently on public GitHub. Buildmarks is not a developer ranking. Representative projects: 0disoft/ai-bom-generator: Docs + examples; Release + manifest. 0disoft/dsh-ci-diet: Docs + examples</desc>
+  <desc id="desc">First Steps Coach. The first steps feel supported. The path is gathering a longer story. Buildmarks reviewed 30 repositories and found 32 project practices. The overall result is Gold I, 63 out of 100. Maintainability Gold I, 69 out of 100, Project Readiness Gold I, 68 out of 100, Ease of Use Platinum IV, 76 out of 100, Shipping Gold II, 56 out of 100, Consistency Gold IV, 38 out of 100, Project Care Gold II, 59 out of 100. Owner-supplied private repositories are included and cannot be checked independently on public GitHub. Buildmarks is not a developer ranking. Representative projects: 0disoft/buildmarks: Docs + examples; Release + manifest. 0disoft/clarissimi: Docs + examples</desc>
   <style>.card { --surface:#f4eedf;--text:#203044;--muted:#6b6260;--accent:#ac513d;--secondary:#dbc9a9;--track:#e0d7c6;--chip:#ebe1cf;--line:#d3c8b5; }
     .card-dark { --surface:#292b36;--text:#f4eedf;--muted:#c9beb6;--accent:#f1a58d;--secondary:#d8c6a4;--track:#4d454a;--chip:#3c3740;--line:#6e6064; }
     @media (prefers-color-scheme: dark) { .card-auto { --surface:#292b36;--text:#f4eedf;--muted:#c9beb6;--accent:#f1a58d;--secondary:#d8c6a4;--track:#4d454a;--chip:#3c3740;--line:#6e6064; } }
@@ -69,15 +69,15 @@
   <text x="24" y="156" class="tagline"><tspan x="24">The first steps feel supported.</tspan><tspan x="24" dy="16">The path is gathering a longer</tspan><tspan x="24" dy="16">story.</tspan></text>
   <path d="M24 210h372" class="divider" aria-hidden="true" />
   <g aria-label="Representative projects and observed details">
-    <g role="img" aria-label="0disoft/ai-bom-generator: Docs + examples; Release + manifest">
-      <title>0disoft/ai-bom-generator: Docs + examples; Release + manifest</title>
+    <g role="img" aria-label="0disoft/buildmarks: Docs + examples; Release + manifest">
+      <title>0disoft/buildmarks: Docs + examples; Release + manifest</title>
       <g transform="translate(24 223)" class="small-icon"><rect x="2" y="1" width="12" height="14" rx="2"/><path d="M5 1v10l3-2 3 2V1M2 12h12"/></g>
-      <text x="48" y="236" class="project">ai-bom-generator</text>
+      <text x="48" y="236" class="project">buildmarks</text>
     </g>
-<g role="img" aria-label="0disoft/dsh-ci-diet: Docs + examples">
-      <title>0disoft/dsh-ci-diet: Docs + examples</title>
+<g role="img" aria-label="0disoft/clarissimi: Docs + examples">
+      <title>0disoft/clarissimi: Docs + examples</title>
       <g transform="translate(214 223)" class="small-icon"><rect x="2" y="1" width="12" height="14" rx="2"/><path d="M5 1v10l3-2 3 2V1M2 12h12"/></g>
-      <text x="238" y="236" class="project">dsh-ci-diet</text>
+      <text x="238" y="236" class="project">clarissimi</text>
     </g>
   </g>
   <g role="img" aria-label="Public + Private Projects · 30 reviewed">
@@ -85,15 +85,15 @@
     <g transform="translate(24 254)" class="small-icon"><rect x="2" y="7" width="12" height="8" rx="2"/><path d="M5 7V4a3 3 0 0 1 6 0v3"/></g>
     <text x="48" y="267" class="footer">30 repos</text>
   </g>
-  <g role="img" aria-label="95% checked">
-    <title>95% checked</title>
+  <g role="img" aria-label="Early look · 95% checked">
+    <title>Early look · 95% checked</title>
     <g transform="translate(154 254)" class="small-icon"><circle cx="8" cy="8" r="6.5"/><path d="m5 8 2 2 4-4"/></g>
-    <text x="178" y="267" class="footer">95%</text>
+    <text x="178" y="267" class="footer">~95%</text>
   </g>
-  <g role="img" aria-label="Generated 2026-12-16 · v0.6.0">
-    <title>Generated 2026-12-16 · v0.6.0</title>
+  <g role="img" aria-label="Generated 2026-12-18 · v1.19.1">
+    <title>Generated 2026-12-18 · v1.19.1</title>
     <g transform="translate(276 254)" class="small-icon"><rect x="1" y="3" width="14" height="12" rx="2"/><path d="M4 1v4m8-4v4M1 7h14"/></g>
-    <text x="300" y="267" class="footer">2026-12-16</text>
+    <text x="300" y="267" class="footer">2026-12-18</text>
   </g>
   <text x="24" y="292" class="footer">Public + Private Projects · Owner-supplied</text>
 </svg>
