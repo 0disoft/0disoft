@@ -96,7 +96,7 @@ jobs:
         if: steps.cadence.outputs.should_run == 'true'
         continue-on-error: true
         timeout-minutes: 10
-        uses: 0disoft/buildmarks@e7a86647426048c276f6f723d431ee7952eac26d # v0.6.0
+        uses: 0disoft/buildmarks@5b18ca7d05be56e54b3282b411dc33e4a4308d5a # v1.19.1
         with:
           username: ${{ github.repository_owner }}
           output: assets/buildmarks-profile.svg
@@ -110,7 +110,7 @@ jobs:
         id: public_card
         if: steps.cadence.outputs.should_run == 'true' && steps.private_card.outcome == 'failure'
         timeout-minutes: 10
-        uses: 0disoft/buildmarks@e7a86647426048c276f6f723d431ee7952eac26d # v0.6.0
+        uses: 0disoft/buildmarks@5b18ca7d05be56e54b3282b411dc33e4a4308d5a # v1.19.1
         with:
           username: ${{ github.repository_owner }}
           output: assets/buildmarks-profile.svg
